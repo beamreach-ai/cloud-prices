@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Cloud prices: AWS, Azure and Google Cloud"
+authors:
+  - name: "Beamreach Intelligence LDA"
+    website: "https://beamreach.ai"
+url: "https://beamreach.ai/docs/cloud-price-changes.html"
+repository-code: "https://github.com/beamreach-ai/cloud-prices"
+license: CC-BY-4.0

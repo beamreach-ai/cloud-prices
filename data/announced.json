@@ -1,0 +1,93 @@
+[
+ {
+  "date": "2027-01-01",
+  "cloud": "aws",
+  "service": "Support plans",
+  "change": "Developer, Business and Enterprise On-Ramp plans end; Business Support+ replaces them",
+  "source": "https://beamreach.ai/docs/aws-aws-developer-business-and-enterprise-on-ramp-2026-12.html"
+ },
+ {
+  "date": "2027-01-01",
+  "cloud": "gcp",
+  "service": "Gemini on Vertex AI",
+  "change": "Gemini 3.8 Flash, Gemini 3.7 Flash, and CodeMender using these models are offered with introductory pricing of $0.75 / $3.75 per 1M tokens input / output through December 31, 2026. Starting January 1, 2027, standard pricing of $1.5 / $7.5 per 1M tokens input …",
+  "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+ },
+ {
+  "date": "2027-01-07",
+  "cloud": "aws",
+  "service": "EC2 Capacity Blocks",
+  "change": "Effective January 7, 2027, hourly rates per accelerator for P6-B200 instances will be $15.629 in all available AWS Regions except Asia Pacific (Mumbai) and Asia Pacific (Hyderabad).",
+  "source": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+ },
+ {
+  "date": "2027-01-07",
+  "cloud": "aws",
+  "service": "SageMaker AI",
+  "change": "Effective January 7, 2027, hourly rates per instance for ml.p6-b200.48xlarge will be $143.78749 in all available AWS Regions except Asia Pacific (Mumbai) and Asia Pacific (Hyderabad).",
+  "source": "https://aws.amazon.com/sagemaker/ai/pricing/"
+ },
+ {
+  "date": "2027-01-25",
+  "cloud": "gcp",
+  "service": "DNS",
+  "change": "Outbound endpoint hourly charges are waived ($0.00) during Public Preview (Starting October 12th, 2026) and take effect at General Availability (Starting January 25th, 2027).",
+  "source": "https://cloud.google.com/dns/pricing"
+ },
+ {
+  "date": "2027-02-01",
+  "cloud": "aws",
+  "service": "AWS WAF",
+  "change": "Web ACL, rule, rule group, capacity, body inspection, CAPTCHA, and Challenge charges are removed. Usage through January 31, 2027 is billed at current pricing.",
+  "source": "https://aws.amazon.com/waf/pricing/"
+ },
+ {
+  "date": "2027-02-01",
+  "cloud": "azure",
+  "service": "Reservations",
+  "change": "New reservations for VMs, App Service and SQL Database can no longer be exchanged",
+  "source": "https://beamreach.ai/docs/azure-azure-ends-exchanges-for-new-reservations-on-2026-12.html"
+ },
+ {
+  "date": "2027-02-01",
+  "cloud": "azure",
+  "service": "Virtual Machines and part of storage",
+  "change": "+8% to +17% in seven Regions: Dublin +17%, France +11%, Amsterdam and Norway +9%, Singapore +8%",
+  "source": "https://beamreach.ai/docs/azure-price-increase-february-2027.html"
+ },
+ {
+  "date": "2027-03-01",
+  "cloud": "aws",
+  "service": "Bedrock",
+  "change": "GPT-6.2 Astra in Ultrafast mode is available at promotional pricing of 3x the Standard rate through February 28, 2027. Starting March 1, 2027, Ultrafast pricing moves to 6x the Standard rate.",
+  "source": "https://aws.amazon.com/bedrock/pricing/"
+ },
+ {
+  "date": "2027-03-01",
+  "cloud": "aws",
+  "service": "RDS Aurora",
+  "change": "If you deploy in US East (Ohio), you will be charged $0.100 per vCPU-hr between March 1, 2025 to February 28, 2027. Starting March 1, 2027, you will be charged $0.200 per vCPU-hr.",
+  "source": "https://aws.amazon.com/rds/aurora/pricing/"
+ },
+ {
+  "date": "2027-04-01",
+  "cloud": "gcp",
+  "service": "Knowledge Catalog",
+  "change": "Billing for Looker Core design-time lineage processing starts on April 1, 2027.",
+  "source": "https://cloud.google.com/products/knowledge-catalog/pricing"
+ },
+ {
+  "date": "2027-09-01",
+  "cloud": "gcp",
+  "service": "Cloud Monitoring",
+  "change": "Starting no sooner than September 1, 2027, Cloud Monitoring will begin charging for alerting .",
+  "source": "https://cloud.google.com/stackdriver/pricing"
+ },
+ {
+  "date": "2027-11-07",
+  "cloud": "aws",
+  "service": "OpenSearch Service",
+  "change": "Storage costs remain unchanged. Extended Support for Elasticsearch versions 6.8, 7.9, and 7.10, OpenSearch version 1.3, and OpenSearch versions 2.11– 2.17 and OpenSearch 2.19 (From November 7, 2027 onwards): For these versions, you will be charged the …",
+  "source": "https://aws.amazon.com/opensearch-service/pricing/"
+ }
+]
