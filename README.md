@@ -133,7 +133,7 @@ AWS Capacity Blocks rose by 15% to 75% in the same year. Report, charts and PDF:
 | [data/capacity-blocks.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/capacity-blocks.csv) | AWS Capacity Blocks, every instance type and Region |
 | [data/capacity-blocks-history.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/capacity-blocks-history.csv) | old and new Capacity Blocks rates |
 | [data/cloud-comparison.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/cloud-comparison.csv) | same machine, disk, database, traffic and workload on three clouds |
-| [data/aws-ec2.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/aws-ec2.csv) | 22,736 on-demand EC2 prices, all sizes and Regions |
+| [data/aws-ec2.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/aws-ec2.csv) | 22,760 on-demand EC2 prices, all sizes and Regions |
 | [data/azure-vm.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/azure-vm.csv) | 67,146 pay-as-you-go Azure VM prices, all sizes and Regions |
 | [data/azure-february-2027.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/azure-february-2027.csv) | Azure VM prices before and after 1 February 2027, calculated |
 | [data/2026-vm-price-changes.csv](https://github.com/beamreach-ai/cloud-prices/blob/main/data/2026-vm-price-changes.csv) | every VM price that changed in 2026 |
