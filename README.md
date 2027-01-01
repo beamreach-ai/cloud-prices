@@ -2,7 +2,7 @@
 
 List prices, price changes and announced price increases on the three big clouds, as tables and as CSV and JSON files. A script reads price lists and pricing pages every 3 hours and VM prices once a day, and commits what changed, so the git history of this repository is a price history.
 
-**Last checked: 31 December 2026.** Next announced change: 1 January 2027, AWS, Support plans.
+**Last checked: 1 January 2027.** Next announced change: 1 January 2027, AWS, Support plans.
 
 Contents: [Announced price changes](#announced-price-changes) · [AWS GPU prices](#aws-gpu-capacity-blocks-price-per-gpu-hour) · [Same machine on three clouds](#same-machine-on-three-clouds) · [Same workload](#same-workload-on-three-clouds) · [Prices that changed](#prices-that-changed) · [2026 in numbers](#2026-in-numbers) · [Files](#files) · [Cite](#cite-and-reuse)
 
@@ -157,7 +157,7 @@ There is also an [RSS feed of price changes](https://beamreach.ai/feeds/cloud-pr
 
 Data and tables are free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a credit to Beamreach:
 
-> Beamreach, "Cloud prices: AWS, Azure and Google Cloud", checked 31 December 2026. https://beamreach.ai/docs/cloud-price-changes.html
+> Beamreach, "Cloud prices: AWS, Azure and Google Cloud", checked 1 January 2027. https://beamreach.ai/docs/cloud-price-changes.html
 
 The Google Cloud machine prices in the comparison come from the [open dataset by Nils Knieling](https://github.com/Cyclenerd/google-cloud-pricing-cost-calculator) (Apache 2.0).
 
