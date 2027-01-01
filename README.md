@@ -95,22 +95,25 @@ The first two are per month. Charts and method: [AWS vs Azure vs Google Cloud pr
 
 ## Prices that changed
 
-The latest changes in the providers' price lists. The [full list](https://github.com/beamreach-ai/cloud-prices/blob/main/data/changes.csv) has 18, telephone rates included.
+The latest changes in the providers' price lists. The [full list](https://github.com/beamreach-ai/cloud-prices/blob/main/data/changes.csv) has 54, telephone rates included.
 
 | Date | Cloud | Service | Item | Old | New | Per |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4 December 2026 | AWS | Connect | `USE1-ai-multi-region-guided-message` | $0.0202 | $0.0144 | Messages |
-| 1 December 2026 | AWS | Security Agent | `USE1-Threat-Modeling` | free | $50.00 | Hours |
-| 1 December 2026 | AWS | Bedrock AgentCore | `USE1-Evaluations:Consumption-based:BuiltIn-Output:Tier1` | $12.00 | $1.00 | 1M Output Tokens |
-| 1 December 2026 | AWS | Bedrock AgentCore | `USE1-Evaluations:Consumption-based:BuiltIn-Input:Tier1` | $2.40 | $0.2 | 1M Input Tokens |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueExportablePublicCertificateWildcardDomain` | $79.00 | free | Certificate Domain Name |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueExportablePublicCertificateDomain` | $7.00 | free | Certificate Domain Name |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueACMEPublicCertificateWildcardDomain (from 500)` | $2.50 | free | Certificate Domain Name |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueACMEPublicCertificateWildcardDomain` | $5.00 | free | Certificate Domain Name |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueACMEPublicCertificateDomain (from 4000)` | $0.25 | free | Certificate Domain Name |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueACMEPublicCertificateDomain (from 1000)` | $0.5 | free | Certificate Domain Name |
-| 1 December 2026 | AWS | Certificate Manager | `USE1-IssueACMEPublicCertificateDomain` | $1.00 | free | Certificate Domain Name |
-| 1 May 2026 | AWS | Elemental Media Convert | `IAD-P-NA-AUD-NA-NA` | $0.005 | $0.00468 | minutes |
+| 1 January 2027 | Azure | SQL Managed Instance | `SQL Managed Instance General Purpose - Premium Series Compute, Zone Redundancy vCore` | $0.01 | $0.106 | 1 Hour |
+| 1 January 2027 | Azure | Logic Apps | `Logic Apps, Automation Enterprise Connector Actions` | $0.001 | free | 1 |
+| 1 January 2027 | Azure | Logic Apps | `Logic Apps, Automation Data Retention` | $0.12 | free | 1 GB/Month |
+| 1 January 2027 | Azure | Logic Apps | `Logic Apps, Automation Azure Agent Credits` | $0.01 | free | 1 |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol ShCo Opt Fl Gl 1M Tokens` | $10.00 | $15.00 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol ShCo Inp Fl Gl 1M Tokens` | $2.00 | $2.50 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol ShCo Cd Wr Fl Gl 1M Tokens` | $2.50 | $3.125 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol ShCo Cd Inp Fl Gl 1M Tokens` | $0.2 | $0.25 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol LoCo Opt Fl Gl 1M Tokens` | $15.00 | $22.50 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol LoCo Inp Fl Gl 1M Tokens` | $4.00 | $5.00 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol LoCo Cd Wr Fl Gl 1M Tokens` | $5.00 | $6.25 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 56sol LoCo Cd Inp Fl Gl 1M Tokens` | $0.4 | $0.5 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 5.6 sol ShortCo Opt Std Gl 1M Tokens` | $20.00 | $30.00 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 5.6 sol ShortCo Opt Std DZ 1M Tokens` | $22.00 | $33.00 | 1M |
+| 1 January 2027 | Azure | Foundry Models | `Azure OpenAI GPT5, 5.6 sol ShortCo Opt PP Gl 1M Tokens` | $40.00 | $60.00 | 1M |
 
 ## 2026 in numbers
 
