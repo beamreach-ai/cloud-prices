@@ -1,17 +1,17 @@
 group,item,unit,aws_name,aws_usd,azure_name,azure_usd,gcp_name,gcp_usd,checked
-machine,"General purpose, Intel, 4 vCPU, 16 GiB",hour,m8i.xlarge,0.21168,D4s v6,0.202,n4-standard-4,0.1814,2026-12-26
-machine,"General purpose, AMD, 4 vCPU, 16 GiB",hour,m8a.xlarge,0.24344,D4as v6,0.182,n4d-standard-4,0.1694,2026-12-26
-machine,"General purpose, Arm, 4 vCPU, 16 GiB",hour,m8g.xlarge,0.17952,D4ps v6,0.14,n4a-standard-4,0.154,2026-12-26
-machine,"Less memory, Intel, 4 vCPU, 8 GiB",hour,c8i.xlarge,0.18742,D4ls v6,0.179,n4-highcpu-4,0.15308,2026-12-26
-machine,"More memory, Intel, 4 vCPU, 32 GiB",hour,r8i.xlarge,0.27784,E4s v6,0.265,n4-highmem-4,0.23804,2026-12-26
-machine,"Low cost, limited CPU, 4 vCPU, 16 GiB",hour,t3.xlarge,0.1664,B4as v2,0.15,e2-standard-4,0.13402284,2026-12-26
-machine,"8 x NVIDIA H100, 8 GPUs",hour,p5.48xlarge,55.04,ND96isr H100 v5,98.32,a3-highgpu-8g,88.4899999025753,2026-12-26
-unit,SSD disk,GB-month,EBS gp3,0.08,Premium SSD v2,0.0803,Hyperdisk Balanced,0.07999997,2026-12-26
-unit,Object storage,GB-month,S3 Standard,0.023,Blob Hot LRS,0.0208,Cloud Storage Standard,0.02,2026-12-26
-unit,Traffic to the internet,GB,"first 10 TB, after 100 GB free",0.09,"first 10 TB, after 100 GB free",0.087,"first 1 TB, Premium Tier",0.12,2026-12-26
-unit,"PostgreSQL, 4 vCPU, 16 GiB, one zone",hour,RDS db.m7i.xlarge,0.356,"Flexible Server, 4 vCore Ddsv5",0.356,Cloud SQL Enterprise,0.2772,2026-12-26
-unit,PostgreSQL storage,GB-month,gp3,0.115,Premium SSD,0.115,SSD,0.17000021,2026-12-26
-unit,Kubernetes cluster fee,hour,EKS,0.1,AKS Standard,0.1,GKE,0.1,2026-12-26
-workload,Web application,total,"3 Intel VMs (4 vCPU, 16 GiB), 300 GB disk, PostgreSQL with 100 GB, 1,000 GB object storage, 1,000 GB traffic out",862.96,,836.95,,780.62,2026-12-26
-workload,Kubernetes cluster,total,"10 Arm nodes (4 vCPU, 16 GiB), 100 GB disk each, cluster fee",1463.5,,1175.3,,1277.2,2026-12-26
-workload,"AI training, one week",total,One server with 8 H100 GPUs for 168 hours,9246.72,,16517.76,,14866.32,2026-12-26
+machine,"General purpose, Intel, 4 vCPU, 16 GiB",hour,m8i.xlarge,0.21168,D4s v6,0.202,n4-standard-4,0.1814,2027-01-02
+machine,"General purpose, AMD, 4 vCPU, 16 GiB",hour,m8a.xlarge,0.24344,D4as v6,0.182,n4d-standard-4,0.1694,2027-01-02
+machine,"General purpose, Arm, 4 vCPU, 16 GiB",hour,m8g.xlarge,0.17952,D4ps v6,0.14,n4a-standard-4,0.154,2027-01-02
+machine,"Less memory, Intel, 4 vCPU, 8 GiB",hour,c8i.xlarge,0.18742,D4ls v6,0.179,n4-highcpu-4,0.15308,2027-01-02
+machine,"More memory, Intel, 4 vCPU, 32 GiB",hour,r8i.xlarge,0.27784,E4s v6,0.265,n4-highmem-4,0.23804,2027-01-02
+machine,"Low cost, limited CPU, 4 vCPU, 16 GiB",hour,t3.xlarge,0.1664,B4as v2,0.15,e2-standard-4,0.13402284,2027-01-02
+machine,"8 x NVIDIA H100, 8 GPUs",hour,p5.48xlarge,55.04,ND96isr H100 v5,98.32,a3-highgpu-8g,88.4899999025753,2027-01-02
+unit,SSD disk,GB-month,EBS gp3,0.08,Premium SSD v2,0.0803,Hyperdisk Balanced,0.07999997,2027-01-02
+unit,Object storage,GB-month,S3 Standard,0.023,Blob Hot LRS,0.0208,Cloud Storage Standard,0.02,2027-01-02
+unit,Traffic to the internet,GB,"first 10 TB, after 100 GB free",0.09,"first 10 TB, after 100 GB free",0.087,"first 1 TB, Premium Tier",0.12,2027-01-02
+unit,"PostgreSQL, 4 vCPU, 16 GiB, one zone",hour,RDS db.m7i.xlarge,0.356,"Flexible Server, 4 vCore Ddsv5",0.356,Cloud SQL Enterprise,0.2772,2027-01-02
+unit,PostgreSQL storage,GB-month,gp3,0.115,Premium SSD,0.115,SSD,0.17000021,2027-01-02
+unit,Kubernetes cluster fee,hour,EKS,0.1,AKS Standard,0.1,GKE,0.1,2027-01-02
+workload,Web application,total,"3 Intel VMs (4 vCPU, 16 GiB), 300 GB disk, PostgreSQL with 100 GB, 1,000 GB object storage, 1,000 GB traffic out",862.96,,836.95,,780.62,2027-01-02
+workload,Kubernetes cluster,total,"10 Arm nodes (4 vCPU, 16 GiB), 100 GB disk each, cluster fee",1463.5,,1175.3,,1277.2,2027-01-02
+workload,"AI training, one week",total,One server with 8 H100 GPUs for 168 hours,9246.72,,16517.76,,14866.32,2027-01-02

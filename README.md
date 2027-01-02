@@ -69,7 +69,7 @@ Full page with every Region: [AWS Capacity Blocks pricing](https://beamreach.ai/
 
 ## Same machine on three clouds
 
-On-demand Linux list price per hour in USD: AWS US East (N. Virginia), Azure East US, Google Cloud us-central1. Checked 26 December 2026.
+On-demand Linux list price per hour in USD: AWS US East (N. Virginia), Azure East US, Google Cloud us-central1. Checked 2 January 2027.
 
 | Shape | AWS | Azure | Google Cloud | Lowest |
 | --- | --- | --- | --- | --- |
