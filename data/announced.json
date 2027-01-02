@@ -1,19 +1,5 @@
 [
  {
-  "date": "2027-01-01",
-  "cloud": "aws",
-  "service": "Support plans",
-  "change": "Developer, Business and Enterprise On-Ramp plans end; Business Support+ replaces them",
-  "source": "https://beamreach.ai/docs/aws-aws-developer-business-and-enterprise-on-ramp-2026-12.html"
- },
- {
-  "date": "2027-01-01",
-  "cloud": "gcp",
-  "service": "Gemini on Vertex AI",
-  "change": "Gemini 3.8 Flash, Gemini 3.7 Flash, and CodeMender using these models are offered with introductory pricing of $0.75 / $3.75 per 1M tokens input / output through December 31, 2026. Starting January 1, 2027, standard pricing of $1.5 / $7.5 per 1M tokens input …",
-  "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
- },
- {
   "date": "2027-01-07",
   "cloud": "aws",
   "service": "EC2 Capacity Blocks",

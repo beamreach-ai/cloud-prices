@@ -2,7 +2,7 @@
 
 List prices, price changes and announced price increases on the three big clouds, as tables and as CSV and JSON files. A script reads price lists and pricing pages every 3 hours and VM prices once a day, and commits what changed, so the git history of this repository is a price history.
 
-**Last checked: 1 January 2027.** Next announced change: 1 January 2027, AWS, Support plans.
+**Last checked: 2 January 2027.** Next announced change: 7 January 2027, AWS, EC2 Capacity Blocks.
 
 Contents: [Announced price changes](#announced-price-changes) · [AWS GPU prices](#aws-gpu-capacity-blocks-price-per-gpu-hour) · [Same machine on three clouds](#same-machine-on-three-clouds) · [Same workload](#same-workload-on-three-clouds) · [Prices that changed](#prices-that-changed) · [2026 in numbers](#2026-in-numbers) · [Files](#files) · [Cite](#cite-and-reuse)
 
@@ -12,8 +12,6 @@ Not in effect yet. The text is the provider's own wording where the source is a 
 
 | Date | Cloud | Service | What changes | Source |
 | --- | --- | --- | --- | --- |
-| 1 January 2027 | AWS | Support plans | Developer, Business and Enterprise On-Ramp plans end; Business Support+ replaces them | [details](https://beamreach.ai/docs/aws-aws-developer-business-and-enterprise-on-ramp-2026-12.html) |
-| 1 January 2027 | Google Cloud | Gemini on Vertex AI | Gemini 3.8 Flash, Gemini 3.7 Flash, and CodeMender using these models are offered with introductory pricing of $0.75 / $3.75 per 1M tokens input / output through December 31, 2026. Starting January 1, 2027, standard pricing of $1.5 / $7.5 per 1M tokens input … | [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) |
 | 7 January 2027 | AWS | EC2 Capacity Blocks | Effective January 7, 2027, hourly rates per accelerator for P6-B200 instances will be $15.629 in all available AWS Regions except Asia Pacific (Mumbai) and Asia Pacific (Hyderabad). | [pricing page](https://aws.amazon.com/ec2/capacityblocks/pricing/) |
 | 7 January 2027 | AWS | SageMaker AI | Effective January 7, 2027, hourly rates per instance for ml.p6-b200.48xlarge will be $143.78749 in all available AWS Regions except Asia Pacific (Mumbai) and Asia Pacific (Hyderabad). | [pricing page](https://aws.amazon.com/sagemaker/ai/pricing/) |
 | 25 January 2027 | Google Cloud | DNS | Outbound endpoint hourly charges are waived ($0.00) during Public Preview (Starting October 12th, 2026) and take effect at General Availability (Starting January 25th, 2027). | [pricing page](https://cloud.google.com/dns/pricing) |
@@ -160,7 +158,7 @@ There is also an [RSS feed of price changes](https://beamreach.ai/feeds/cloud-pr
 
 Data and tables are free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a credit to Beamreach:
 
-> Beamreach, "Cloud prices: AWS, Azure and Google Cloud", checked 1 January 2027. https://beamreach.ai/docs/cloud-price-changes.html
+> Beamreach, "Cloud prices: AWS, Azure and Google Cloud", checked 2 January 2027. https://beamreach.ai/docs/cloud-price-changes.html
 
 The Google Cloud machine prices in the comparison come from the [open dataset by Nils Knieling](https://github.com/Cyclenerd/google-cloud-pricing-cost-calculator) (Apache 2.0).
 
